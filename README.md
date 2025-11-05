@@ -22,7 +22,7 @@ A simple and fun 3D survival game made with Unity. Feed the animals, avoid colli
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/your-repository-name.git
+    git clone https://github.com/birdbox219/Prototype2-Bouns-UI
     ```
 2.  **Open the project in Unity:**
     *   Open Unity Hub.
